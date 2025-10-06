@@ -34,8 +34,8 @@ They are used here for educational and non-commercial purposes only.
 ---
 📩 You can contact me to get the Source Code:
 anhnguyenhaii2309@gmail.com
-
+---
 Thanks for checking out The Remain 💙
+
 Feel free to leave feedback or suggestions!
-Thanks for checking out **The Remain** 💙
-Feel free to leave feedback or suggestions!
+
